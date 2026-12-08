@@ -10,7 +10,7 @@ public class CircleCircumfrence {
 
         System.out.print("Enter the radius: ");
         double radius = input.nextDouble();
- 
+  
         if (radius < 0) {
             System.out.println("Negative radii are illegal");
         } else {
